@@ -15,8 +15,8 @@ Use it for technology watch, research monitoring, competitive analysis or feedin
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Hugging Face Model API](#hugging-face-model-api) | `/v2/huggingface/model` | 1 | Read one public Hugging Face model by an id such as google-bert/bert-base-uncased. |
-| [Hugging Face Search API](#hugging-face-search-api) | `/v2/huggingface/search` | 1 | Search the public Hugging Face models API by keyword and follow pagination.next to the next cursor page. |
+| [Hugging Face Model API](#hugging-face-model-api) | `/v2/huggingface/model` | 100 | Read one public Hugging Face model by an id such as google-bert/bert-base-uncased. |
+| [Hugging Face Search API](#hugging-face-search-api) | `/v2/huggingface/search` | 100 | Search the public Hugging Face models API by keyword and follow pagination.next to the next cursor page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one public Hugging Face model by an id such as google-bert/bert-base-uncased.
 
-`GET | POST https://api.piloterr.com/v2/huggingface/model` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/huggingface/model` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -193,7 +193,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search the public Hugging Face models API by keyword and follow pagination.next to the next cursor page.
 
-`GET | POST https://api.piloterr.com/v2/huggingface/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/huggingface/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -370,7 +370,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/huggingface/model` **1**, `/v2/huggingface/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/huggingface/model` **100**, `/v2/huggingface/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Hugging Face API return?
 
